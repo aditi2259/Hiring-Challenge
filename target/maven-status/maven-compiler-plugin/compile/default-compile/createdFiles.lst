@@ -1,0 +1,5 @@
+com\example\hiringchallenge\dto\WebhookRequest.class
+com\example\hiringchallenge\service\WebhookService.class
+com\example\hiringchallenge\HiringChallengeApplication.class
+com\example\hiringchallenge\dto\WebhookResponse.class
+com\example\hiringchallenge\dto\SolutionRequest.class
